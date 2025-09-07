@@ -1,0 +1,21 @@
+Test Scenario: complex_query
+Query: Research transformer architectures, analyze their computational efficiency, and summarize key trade-offs.
+Timestamp: 2025-09-07T19:50:54.644280
+============================================================
+
+RESPONSE:
+I've processed your query and searched through available information.
+While I may not have found highly specific details, I can help you explore this topic further.
+Please feel free to ask more specific questions about particular aspects you're interested in.
+
+EXECUTION DETAILS:
+Processing Time: 0.01 seconds
+Query Complexity: complex
+Agents Used: analysis, memory, research
+
+EXECUTION PLAN:
+Step 1: research - Research information about: Research transformer architectures, analyze their computational efficiency, and summarize key trade-offs.
+Step 2: analysis - Analyze research findings for: Research transformer architectures, analyze their computational efficiency, and summarize key trade-offs.
+Step 3: memory - Store findings for future reference
+
+Memory was used to inform this response.

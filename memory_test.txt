@@ -1,0 +1,18 @@
+Test Scenario: memory_test
+Query: What did we discuss about neural networks earlier?
+Timestamp: 2025-09-07T19:50:54.649266
+============================================================
+
+RESPONSE:
+Based on our previous discussions:
+
+
+EXECUTION DETAILS:
+Processing Time: 0.00 seconds
+Query Complexity: moderate
+Agents Used: memory
+
+EXECUTION PLAN:
+Step 1: memory - Retrieve information from previous conversations
+
+Memory was used to inform this response.

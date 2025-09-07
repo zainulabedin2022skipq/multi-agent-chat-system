@@ -1,0 +1,21 @@
+Test Scenario: simple_query
+Query: What are the main types of neural networks?
+Timestamp: 2025-09-07T19:50:54.638296
+============================================================
+
+RESPONSE:
+**Research Findings:**
+1. Neural networks are computing systems inspired by biological neural networks.
+2. Main types include feedforward, recurrent (RNN), and convolutional (CNN) networks.
+3. CNNs are particularly effective for image processing tasks.
+4. RNNs can process sequences by maintaining hidden states across time steps.
+
+
+EXECUTION DETAILS:
+Processing Time: 0.01 seconds
+Query Complexity: moderate
+Agents Used: memory, research
+
+EXECUTION PLAN:
+Step 1: research - Research information about: What are the main types of neural networks?
+Step 2: memory - Store findings for future reference

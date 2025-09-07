@@ -1,0 +1,26 @@
+version: '3.8'
+
+services:
+  multiagent-system:
+    build: .
+    container_name: multiagent-chat-system
+    volumes:
+      - ./outputs:/app/outputs
+      - ./memory.db:/app/memory.db
+    environment:
+      - PYTHONUNBUFFERED=1
+    stdin_open: true
+    tty: true
+    command: python multiagent_system.py interactive
+
+  test-runner:
+    build: .
+    container_name: multiagent-test-runner
+    volumes:
+      - ./outputs:/app/outputs
+      - ./memory.db:/app/memory.db
+    environment:
+      - PYTHONUNBUFFERED=1
+    command: python multiagent_system.py test
+    profiles:
+      - test
